@@ -1,0 +1,7 @@
+*.csv.bak
+*.keras
+__pycache__/
+.ipynb_checkpoints/
+Epileptic Seizure Recognition.csv
+data.csv
+.venv/
