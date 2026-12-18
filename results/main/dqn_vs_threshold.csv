@@ -1,0 +1,4 @@
+,detection_rate_pct,mean_latency_chunks,mean_latency_s,false_alarms_per_hour,alert_precision_pct,total_reward
+"Fixed threshold (tau=0.05, tuned on val)",100.0,0.0,0.0,234.08089887640452,93.55742296918767,7408.0
+Argmax = Seizure,100.0,0.0,0.0,81.41944308744505,97.60479041916167,7218.0
+DQN (50 episodes),100.0,0.0,0.0,463.07308255984367,88.01054018445323,7093.0

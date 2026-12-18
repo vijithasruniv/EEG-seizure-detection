@@ -1,0 +1,185 @@
+{
+  "experiment": "main",
+  "config": {
+    "ns_labels": [
+      5
+    ],
+    "split": "recording",
+    "gan": true,
+    "ns_subsample": false
+  },
+  "n_segments": {
+    "train_real": 4830,
+    "train_total": 9660,
+    "val": 1035,
+    "test": 1035
+  },
+  "n_recordings_test_per_class": {
+    "Non-Seizure": 15,
+    "Pre-Seizure": 15,
+    "Seizure": 15
+  },
+  "dwt": {
+    "snr_db_mean": 17.60912207157362,
+    "snr_db_std": 6.641240248969141
+  },
+  "gan_quality": {
+    "Non-Seizure": {
+      "MMD": 0.002503622534584804,
+      "PSD_similarity_pct": 86.76715087890625,
+      "ACF_similarity": 0.9965523595193809
+    },
+    "Pre-Seizure": {
+      "MMD": 0.0013242772095298783,
+      "PSD_similarity_pct": 80.74080657958984,
+      "ACF_similarity": 0.9991471849780433
+    },
+    "Seizure": {
+      "MMD": 0.0017689427089563337,
+      "PSD_similarity_pct": 89.88034057617188,
+      "ACF_similarity": 0.9969915161519455
+    }
+  },
+  "threshold_preseizure": 0.37,
+  "best_epoch": 45,
+  "epochs_run": 75,
+  "train_accuracy_real_segments": 98.21946169772256,
+  "val_metrics": {
+    "accuracy": 93.81642512077295,
+    "precision": 93.83190649976694,
+    "recall": 93.81642512077293,
+    "f1": 93.81766922727702,
+    "specificity": 96.90821256038647,
+    "auc_macro_ovr": 99.19148638241265,
+    "brier": 0.03158191327793435,
+    "log_loss": 0.18529544945512244,
+    "n_correct": 971,
+    "n_wrong": 64
+  },
+  "test_metrics": {
+    "accuracy": 91.88405797101449,
+    "precision": 91.97784457152817,
+    "recall": 91.8840579710145,
+    "f1": 91.90794303077251,
+    "specificity": 95.94202898550725,
+    "auc_macro_ovr": 97.83784919134636,
+    "brier": 0.04670693384611998,
+    "log_loss": 0.27897837539648207,
+    "n_correct": 951,
+    "n_wrong": 84
+  },
+  "test_metrics_argmax": {
+    "accuracy": 91.78743961352657,
+    "precision": 91.85652377039938,
+    "recall": 91.78743961352657,
+    "f1": 91.78704320485092,
+    "specificity": 95.89371980676329,
+    "auc_macro_ovr": 97.83784919134636,
+    "brier": 0.04670693384611998,
+    "log_loss": 0.27897837539648207,
+    "n_correct": 950,
+    "n_wrong": 85
+  },
+  "per_class": {
+    "Non-Seizure": {
+      "precision": 88.61111111111111,
+      "recall": 92.46376811594203,
+      "f1": 90.49645390070921,
+      "specificity": 94.05797101449275,
+      "support": 345,
+      "auc": 98.06511237135055
+    },
+    "Pre-Seizure": {
+      "precision": 90.6158357771261,
+      "recall": 89.56521739130436,
+      "f1": 90.0874635568513,
+      "specificity": 95.3623188405797,
+      "support": 345,
+      "auc": 96.8804872925856
+    },
+    "Seizure": {
+      "precision": 96.7065868263473,
+      "recall": 93.6231884057971,
+      "f1": 95.139911634757,
+      "specificity": 98.40579710144928,
+      "support": 345,
+      "auc": 98.56794791010293
+    }
+  },
+  "confusion_matrix": [
+    [
+      319,
+      22,
+      4
+    ],
+    [
+      29,
+      309,
+      7
+    ],
+    [
+      12,
+      10,
+      323
+    ]
+  ],
+  "bootstrap_ci": {
+    "accuracy": {
+      "point": 91.88405797101449,
+      "lo": 88.30917874396135,
+      "hi": 95.3623188405797
+    },
+    "precision": {
+      "point": 91.97784457152817,
+      "lo": 88.83793574956391,
+      "hi": 95.36588297939937
+    },
+    "recall": {
+      "point": 91.8840579710145,
+      "lo": 88.30917874396135,
+      "hi": 95.3623188405797
+    },
+    "f1": {
+      "point": 91.90794303077251,
+      "lo": 88.45466681584523,
+      "hi": 95.35088144899909
+    },
+    "auc_macro_ovr": {
+      "point": 97.83784919134636,
+      "lo": 96.37664006161171,
+      "hi": 99.17279983196808
+    }
+  },
+  "calibration": {
+    "Non-Seizure": {
+      "ECE": 0.03814472783050963,
+      "MCE": 0.5059716701507568
+    },
+    "Pre-Seizure": {
+      "ECE": 0.03448932502004835,
+      "MCE": 0.752131775021553
+    },
+    "Seizure": {
+      "ECE": 0.01354138856924675,
+      "MCE": 0.74951171875
+    }
+  },
+  "prevalence_adjusted_90_9_1": {
+    "prevalence": [
+      0.9,
+      0.09,
+      0.01
+    ],
+    "expected_accuracy": 92.21449275362318,
+    "ppv": {
+      "Non-Seizure": 99.05806852292723,
+      "Pre-Seizure": 58.28966673653322,
+      "Seizure": 43.29758713136729
+    },
+    "fraction_predicted": {
+      "Non-Seizure": 84.0086956521739,
+      "Pre-Seizure": 13.828985507246378,
+      "Seizure": 2.1623188405797102
+    }
+  }
+}
